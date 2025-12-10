@@ -1,8 +1,8 @@
 {
   "admin": {
     "username": "admin",
-    "email": "admin@gmail.com",
-    "passwordHash": "admin123",
+    "email": "admin@example.com",
+    "passwordHash": "$2b$10$/StYNHxXEeRs2sd2IXqRHe6YjK9QDoa.2HKWr.DkUXaMDCpBuikdS",
     "role": "super-admin",
     "profilePic": "",
     "loginHistory": []
@@ -263,6 +263,28 @@
         },
         "geo": null,
         "source": "server"
+      },
+      {
+        "time": 1765364292890,
+        "publicIP": "181.199.228.38",
+        "localIPs": [
+          "100.72.158.240",
+          "10.7.83.91"
+        ],
+        "device": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+          "platform": "Linux armv81",
+          "language": "en-US",
+          "screen": {
+            "width": 384,
+            "height": 832,
+            "pixelRatio": 2.8125
+          },
+          "vendor": "Google Inc.",
+          "online": true
+        },
+        "geo": null,
+        "source": "local"
       }
     ],
     "webrtcIPs": [
@@ -270,7 +292,7 @@
       "10.7.83.91"
     ],
     "lastSession": {
-      "time": 1765362940985,
+      "time": 1765364292890,
       "publicIP": "181.199.228.38",
       "localIPs": [
         "100.72.158.240",
@@ -289,7 +311,7 @@
         "online": true
       },
       "geo": null,
-      "source": "server"
+      "source": "local"
     }
   }
 }

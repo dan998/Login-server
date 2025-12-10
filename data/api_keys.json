@@ -1,1 +1,6 @@
-[]
+{
+  "id": "uuid-v4-id",
+  "key": "uuid-v4-key",
+  "name": "key",
+  "created": 1700000000000
+}

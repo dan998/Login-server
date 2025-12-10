@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="topbar">
+    <h1>Admin Dashboard</h1>
+    <div id="top-actions">
+      <button id="refreshBtn">Refresh</button>
+      <button id="backupBtn">Create Backup</button>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <div id="tabs">
+    <button class="tabBtn" data-tab="usersTab">Users</button>
+    <button class="tabBtn" data-tab="syncTab">Sync Queue</button>
+    <button class="tabBtn" data-tab="logsTab">Logs</button>
+    <button class="tabBtn" data-tab="backupsTab">Backups</button>
+    <button class="tabBtn" data-tab="configTab">Config</button>
+    <button class="tabBtn" data-tab="apiKeysTab">API Keys</button>
+    <button class="tabBtn" data-tab="analyticsTab">Analytics</button>
+  </div>
+
+  <div id="content">
+    <section id="usersTab" class="tab active">
+      <h2>Users</h2>
+      <div id="usersControls">
+        <button id="createUserBtn">Create User</button>
+        <input id="searchUser" placeholder="Search username/email" />
+      </div>
+      <div id="usersList"></div>
+    </section>
+
+    <section id="syncTab" class="tab">
+      <h2>Sync Queue</h2>
+      <div id="syncList"></div>
+    </section>
+
+    <section id="logsTab" class="tab">
+      <h2>Audit Logs</h2>
+      <div id="logsList"></div>
+    </section>
+
+    <section id="backupsTab" class="tab">
+      <h2>Backups</h2>
+      <div id="backupsList"></div>
+    </section>
+
+    <section id="configTab" class="tab">
+      <h2>Config</h2>
+      <pre id="configView"></pre>
+      <button id="saveConfigBtn">Save Config</button>
+    </section>
+
+    <section id="apiKeysTab" class="tab">
+      <h2>API Keys</h2>
+      <div id="apiKeysList"></div>
+      <button id="createApiKeyBtn">Create API Key</button>
+    </section>
+
+    <section id="analyticsTab" class="tab">
+      <h2>Analytics</h2>
+      <div id="analyticsView"></div>
+    </section>
+  </div>
+
+  <!-- modal create/edit user -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-body">
+      <h3 id="modalTitle">Create / Edit User</h3>
+      <input id="m_username" placeholder="username" />
+      <input id="m_email" placeholder="email" />
+      <input id="m_password" placeholder="password" />
+      <select id="m_role">
+        <option value="user">user</option>
+        <option value="moderator">moderator</option>
+        <option value="admin">admin</option>
+        <option value="super-admin">super-admin</option>
+      </select>
+      <input id="m_phone" placeholder="phone" />
+      <textarea id="m_profilePic" placeholder="profilePic (base64 url)"></textarea>
+      <div class="modal-actions">
+        <button id="saveUserBtn">Save</button>
+        <button id="deleteUserBtn">Delete</button>
+        <button id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -22,3 +22,8 @@ Review authentication, authorization, session handling, API-key rotation, CORS p
 ## Status
 
 This is an unfinished server prototype. No production deployment or security audit has been completed.
+
+
+## Current public-repository exposure to review
+
+This repository is public, and the tracked data/ directory includes api_keys.json, users.json, master-users.json, logs.json, and sync-queue.json. Do not assume these files are empty or safe to publish. Review them privately without sharing their contents. If they contain real API keys, account records, logs, or personal data, remove the sensitive material from Git history as appropriate, rotate affected keys, and restrict access to the repository/data. Do not commit live production data.
